@@ -12,7 +12,7 @@ Algoritmo que procesa videos de tiradas de 5 dados rojos sobre un papel verde y 
 - **B.** Informa por consola el valor de cada dado en cada tirada.
 - **C.** Genera un video de salida por cada tirada donde, mientras los dados están en reposo, aparecen con su bounding box, un ID y el valor obtenido (por ejemplo `D1-5`).
 
-El detalle de la resolución, los problemas encontrados y las capturas de los pasos intermedios están en el informe: [`Informe_TP3_Cinco_dados.pdf`](Informe_TP3_Cinco_dados.pdf).
+El detalle de la resolución, los problemas encontrados y las capturas de los pasos intermedios están en el informe: [`Informe.pdf`](Informe.pdf).
 
 ## Estructura del repositorio
 
